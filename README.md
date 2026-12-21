@@ -1,7 +1,7 @@
 # mock-terminal
 mimics a WSL/Ubuntu terminal
 cheat on your os assignment - you didnt hear it from me!
-###Current features
+## Current features
 ### username and hostname can be customised
 #### PNG images can be download for easy use
 #### multiple commands pairs - input and output can be entered by the user beforehand and rendered all at once, giving the impression that the user had a proper session executing the commands
